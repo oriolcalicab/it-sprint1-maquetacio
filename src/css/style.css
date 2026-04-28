@@ -1,3 +1,246 @@
 /*
     Aquí va tu código CSS
 */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+    background-color: rgb(211, 226, 221);
+    gap: 20px;
+}
+
+.container-main{
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-direction: column;
+    display: flex;
+    gap: 50px;
+    
+
+}
+
+header{
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    justify-content: space-around;
+
+}
+.barra{
+    gap: 10px;
+    padding: 20px;
+    flex: auto;
+    text-align: center;
+   
+}
+
+.barra img{
+    border-radius: 50%;
+    border: 10px solid #e2a9f1;
+}
+nav{
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+    background-color: aliceblue;
+    border: 10px solid #e2a9f1;
+    
+
+
+}
+
+.nav-a{
+    display: inline-block;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #e2a9f1;
+}
+
+.nav-a:hover{
+    color: #d772f0;
+}
+.hero{
+    width: 100%;
+    height: 400px;
+   
+}
+
+.gallery {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    /* margin-top: 60px; */
+    /* margin-bottom: 60px; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 250px;
+    grid-gap: 50px;
+}
+
+.gallery .box-img figure {
+    width: 100%;
+    height: 100%;
+    border: 5px solid #e2a9f1;
+}
+
+.gallery .box-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery .box-img img:hover {
+    /* box-shadow: 0px 10px 20px rgb(0,0,0,0,5);
+    filter: brightness(0.5); */
+    transform: scale(1.2);
+    border: 5px solid #e2a9f1;
+}
+
+.container {
+    max-width: 1200px;
+    /* margin: 0 auto; */
+}
+
+.footer {
+   padding-top: 40px;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.footer-nav {
+    width: 25%;
+    padding: 0% 15px;
+
+}
+
+.footer-nav img {
+    border-radius: 50%;
+}
+
+.footer-nav h4 {
+   font-size: clamp(1.2rem, 5vw, 2rem);
+    color: rgb(99, 96, 96);
+    margin-bottom: 25px;
+    font-weight: 500;
+    border-bottom: 2px solid #e2a9f1;
+    padding-bottom: 10px;
+    display: inline-block;
+
+}
+
+.footer-nav ul {
+    list-style-type: none;
+}
+
+.footer-nav ul li a {
+    font-size: 18px;
+    text-decoration: none;
+    color: rgb(99, 96, 96);
+    display: block;
+    margin-top: 15px;
+    transition: all .3s ease;
+}
+
+.footer-nav ul li a:hover {
+    color: #e2a9f1;
+    padding-left: 6px;
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+.social-link {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+.footer-social h3 {
+     font-size: clamp(1.2rem, 5vw, 2rem);
+    color: rgb(99, 96, 96);
+    margin-bottom: 25px;
+    font-weight: 500;
+    padding-bottom: 10px;
+    display: inline-block;
+    border-bottom: 2px solid #e2a9f1;
+}
+
+.footer-social a {
+    color: gray;
+    padding: 6px;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+}
+
+.footer-social a:hover {
+    transform: scale(1.7);
+}
+
+.footer-social .copy {
+    text-align: left;
+}
+
+.copy{
+    text-align: center;
+}
+
+
+/* css para tamaño movil */
+@media (max-width: 600px) {
+    nav{
+        flex-direction: column;
+    }
+
+    header{
+        flex-direction: column;
+    }
+
+    .hero img{
+      width: 100%;
+      height: auto;
+    }
+    
+    .gallery{
+        grid-template-columns: auto;
+    }
+
+    .asd img {
+       width: 100%;
+       height: auto;
+    }
+
+    .footer{
+        flex-direction: column;
+    }
+
+    .container{
+        flex-direction: column;
+    }
+
+    .footer-row{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-nav{
+        flex-direction: column;
+        
+    }
+
+}
